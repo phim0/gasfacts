@@ -1,0 +1,476 @@
+{
+  "standard": "AS 5601—2002",
+  "source_pdf": "AS-5601-2002-Gas-Installations(1).pdf",
+  "purpose": "Concise factual extraction matched ONLY to existing GasFacts Clearance Search options; NOT a copy of the standard.",
+  "review_status": "SOURCE-CHECKED AGAINST SUPPLIED BASE EDITION; amendment history, jurisdiction adoption and manufacturer-specific certification NOT independently verified. Use only supported cases.",
+  "entries": [
+    {
+      "gasfacts_check": "domestic_cooking_overhead",
+      "source_clause_or_figure": "5.12.1.1; Figure 5.1",
+      "pdf_pages": [
+        94,
+        95
+      ],
+      "verified_rules": {
+        "rangehood_min_mm": 600,
+        "exhaust_fan_min_mm": 750,
+        "downward_combustible_protection_if_below_mm": 600,
+        "absolute_min_any_overhead_surface_mm": 450,
+        "measurement_origin": "highest part of hob"
+      },
+      "limitations_or_notes": [
+        "Follow manufacturer instructions for rangehood/exhaust fan; protect other combustible overhead surfaces below 600 mm under 5.12.1.2."
+      ],
+      "combustible_protection_clause": {
+        "reference": "5.12.1.2",
+        "surface_temperature_max_rise_above_ambient_C": 65,
+        "informative_examples": "5 mm ceramic tiles, or fire-resistant material faced with sheet metal at least 0.4 mm thick; examples are notes, not universal approval of every installation."
+      },
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "domestic_cooking_adjacent_surfaces",
+      "source_clause_or_figure": "5.12.1.1; Figure 5.1",
+      "pdf_pages": [
+        94,
+        95
+      ],
+      "verified_rules": {
+        "vertical_B_protect_if_below_mm": 200,
+        "protection_C_height_above_hob_mm": 150,
+        "horizontal_D_freestanding_or_elevated_protect_if_below_mm": 200,
+        "horizontal_E_min_mm": 10
+      },
+      "limitations_or_notes": [
+        "For horizontal surface, E >=10 mm OR horizontal surface above trivet; exemption if design prevents flames/vessels extending beyond appliance perimeter.",
+        "Splashback may eliminate rear-wall protection requirement; verify its suitability."
+      ],
+      "combustible_protection_clause": {
+        "reference": "5.12.1.2",
+        "surface_temperature_max_rise_above_ambient_C": 65,
+        "informative_examples": "5 mm ceramic tiles, or fire-resistant material faced with sheet metal at least 0.4 mm thick; examples are notes, not universal approval of every installation."
+      },
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "elevated_cooking_oven_flue",
+      "source_clause_or_figure": "5.12.1.6",
+      "pdf_pages": [
+        93
+      ],
+      "verified_rules": {
+        "outlet_to_overhead_min_mm": 200
+      },
+      "limitations_or_notes": [],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "indoor_barbecue",
+      "source_clause_or_figure": "5.12.3",
+      "pdf_pages": [
+        96
+      ],
+      "verified_rules": {
+        "grease_filter_vertical_mm": 1200,
+        "combustible_overhead_vertical_mm": 1200,
+        "noncombustible_overhead_vertical_mm": 600,
+        "vertical_combustible_side_horizontal_mm": 200,
+        "side_protection_height_mm": 150
+      },
+      "limitations_or_notes": [
+        "Combustible overhead between 600 and 1200 mm can be protected under 5.12.1.2."
+      ],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "commercial_catering_grease_filter",
+      "source_clause_or_figure": "5.12.4.4; Table 5.3",
+      "pdf_pages": [
+        97
+      ],
+      "verified_rules": {
+        "solid_grill_plate_or_deep_fryer_top_pan_mm": 600,
+        "open_flame_hotplate_burner_mm": 1050,
+        "chinese_cooking_table_griddle_barbecue_char_grill_or_open_top_flare_grill_mm": 1350
+      },
+      "limitations_or_notes": [
+        "No general 200 mm low-intensity group listed in Table 5.3: do not copy that newer category.",
+        "Fire-extinguishing exhaust provisions accepted by local health authority may permit reduction; other equipment: manufacturer instructions."
+      ],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "commercial_catering_adjacent",
+      "source_clause_or_figure": "5.12.4.5",
+      "pdf_pages": [
+        97
+      ],
+      "verified_rules": {
+        "above_cooking_surface_not_table_5_3_mm": 600,
+        "open_flame_vessel_overhang_mm": 250,
+        "side_at_least_100_mm_below_cooking_area_mm": 50,
+        "rear_flueway_or_splashback_mm": 50,
+        "rear_or_side_non_open_flame_mm": 50
+      },
+      "limitations_or_notes": [
+        "Manufacturer requirements also apply; fire-resistant protection exceptions under Appendix C."
+      ],
+      "protection_reference": "Appendix C fire-resistant material; suitability and construction must meet the relevant clause; do not assume an automatic clearance reduction.",
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "commercial_catering_support",
+      "source_clause_or_figure": "5.12.4.6",
+      "pdf_pages": [
+        98
+      ],
+      "verified_rules": {
+        "fire_resistant_base_extension_beyond_perimeter_mm": 50,
+        "impervious_to_cooking_fats": true
+      },
+      "limitations_or_notes": [
+        "2002/2004 clause covers equipment installed on combustible support; do not impose newer label-only condition."
+      ],
+      "protection_reference": "Appendix C fire-resistant material; suitability and construction must meet the relevant clause; do not assume an automatic clearance reduction.",
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "flueless_space_heater_shelf",
+      "source_clause_or_figure": "5.12.8.2(e)",
+      "pdf_pages": [
+        99
+      ],
+      "verified_rules": {
+        "above_heater_top_mm": 600
+      },
+      "limitations_or_notes": [
+        "Victorian Appendix L requirement verified in supplied edition; distinguish appliance installation eligibility from shelf measurement."
+      ],
+      "victoria_appendix_L": {
+        "clause": "Appendix L, VIC (reticulated gas), 5.12.8.2",
+        "combustion_products_outlet_min_height_above_floor_mm": 2500,
+        "exception": "Except where clause 5.12.10 applies.",
+        "scope": "Additional restriction on flueless space heater installation; not a replacement for shelf clearance."
+      },
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "overhead_radiant_heater",
+      "source_clause_or_figure": "5.12.8.4; Table 5.5",
+      "pdf_pages": [
+        100
+      ],
+      "verified_rules": {
+        "max_input_MJh_to_min_clearance_mm": [
+          [
+            6,
+            750
+          ],
+          [
+            10,
+            900
+          ],
+          [
+            20,
+            1000
+          ],
+          [
+            60,
+            1100
+          ]
+        ],
+        "indoor_mounting_min_mm": 2500
+      },
+      "limitations_or_notes": [
+        "Table has maximum-input values only up to 60 MJ/h; do not extrapolate >60 MJ/h.",
+        "This is NOT the same input banding as the 2013/2022 version; 10-20 MJ/h maps to 1000 mm.",
+        "Manufacturer mounting height applies if greater; adequate protection may allow reduction; radiant tube heaters excluded."
+      ],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "gas_air_curtain",
+      "source_clause_or_figure": "5.12.10.1",
+      "pdf_pages": [
+        101
+      ],
+      "verified_rules": {
+        "outlet_faces_vertically_down": true,
+        "outlet_height_above_floor_min_mm": 2000,
+        "outlet_perimeter_to_combustible_min_mm": 75,
+        "intake_to_neighbouring_structure_min_mm": 150
+      },
+      "limitations_or_notes": [
+        "Installed above external door; possible door interlock where total gas input density >0.2 MJ/h/m3."
+      ],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "flue_single_wall",
+      "source_clause_or_figure": "5.13.5.8; Table 5.8",
+      "pdf_pages": [
+        111
+      ],
+      "verified_rules": {
+        "water_space_inbuilt_oven_ID_le_150_mm_unprotected_protected": [
+          25,
+          25
+        ],
+        "water_space_inbuilt_oven_ID_gt_150_mm_unprotected_protected": [
+          75,
+          50
+        ],
+        "rectangular_250x50_outside_wall_unprotected_protected": [
+          25,
+          25
+        ]
+      },
+      "limitations_or_notes": [
+        "Other application rows (incinerator, kiln) are not selectable in current GasFacts and excluded from implementation dataset."
+      ],
+      "protection_caution": "Protected clearance values and reductions apply only where the relevant protection/thermal insulation conditions are actually met.",
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "flue_twin_wall",
+      "source_clause_or_figure": "5.13.5.7",
+      "pdf_pages": [
+        111
+      ],
+      "verified_rules": {
+        "outer_surface_to_combustible_min_mm": 10
+      },
+      "limitations_or_notes": [],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "flue_draught_diverter",
+      "source_clause_or_figure": "5.13.4.8",
+      "pdf_pages": [
+        109
+      ],
+      "verified_rules": {
+        "relief_opening_to_wall_min_mm": 75
+      },
+      "limitations_or_notes": [],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "flue_wiring_services",
+      "source_clause_or_figure": "5.13.5.5",
+      "pdf_pages": [
+        110
+      ],
+      "verified_rules": {
+        "with_draught_diverter_min_mm": 75,
+        "without_draught_diverter_min_mm": 150
+      },
+      "limitations_or_notes": [
+        "Thermal insulation may permit reduction."
+      ],
+      "protection_caution": "Protected clearance values and reductions apply only where the relevant protection/thermal insulation conditions are actually met.",
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "open_flue_terminal",
+      "source_clause_or_figure": "5.13.6.4",
+      "pdf_pages": [
+        113
+      ],
+      "verified_rules": {
+        "adjacent_structure_horizontal_mm": 1000,
+        "if_horizontal_less_than_1000_terminal_above_structure_mm": 500,
+        "opening_into_building_mm": 1500,
+        "another_terminal_mm": 200
+      },
+      "limitations_or_notes": [
+        "Except where clauses 5.13.6.5 or 5.13.6.7 apply."
+      ],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "terminal_above_roof",
+      "source_clause_or_figure": "5.13.6.2",
+      "pdf_pages": [
+        113
+      ],
+      "verified_rules": {
+        "nearest_roof_part_mm": 500,
+        "roof_used_by_people_above_roof_mm": 2000,
+        "roof_used_by_people_above_parapet_mm": 500,
+        "nearest_chimney_mm": 200
+      },
+      "limitations_or_notes": [
+        "Source clause 5.13.6.2 reviewed; regulator-accepted reduced-clearance device is not a default option."
+      ],
+      "roof_conditions": {
+        "measurement_before_cowl": true,
+        "trafficable_roof": "2 m above roof; increase as needed to remain at least 500 mm above surrounding parapet.",
+        "roof_clearance_exception": "Roof distance may be reduced only with a device acceptable to the technical regulator ensuring effective flueing.",
+        "figure_5_3_exclusion": "Clause 5.13.6.2 does not apply where 5.13.6.5 governs."
+      },
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "terminal_location",
+      "source_clause_or_figure": "5.13.6.5; Figure 5.3",
+      "pdf_pages": [
+        114
+      ],
+      "verified_rules": {
+        "natural_fan_mm": {
+          "a_Q_le_50": [
+            300,
+            200
+          ],
+          "a_Q_gt_50": [
+            500,
+            300
+          ],
+          "b": [
+            300,
+            300
+          ],
+          "c": [
+            500,
+            300
+          ],
+          "d": [
+            1000,
+            1000
+          ],
+          "e": [
+            500,
+            500
+          ],
+          "f": [
+            150,
+            75
+          ],
+          "g": [
+            500,
+            500
+          ],
+          "h": [
+            500,
+            300
+          ],
+          "k": [
+            1500,
+            1000
+          ],
+          "n_space_heater_Q_le_50": [
+            150,
+            150
+          ],
+          "n_other_Q_le_50": [
+            500,
+            500
+          ],
+          "n_Q_gt_50_le_150": [
+            1000,
+            1000
+          ],
+          "n_Q_gt_150": [
+            1500,
+            1500
+          ]
+        },
+        "j_horizontal_opening_bands_Q_lower_exclusive_upper_inclusive_natural_fan_mm": [
+          [
+            0,
+            150,
+            500,
+            300
+          ],
+          [
+            150,
+            200,
+            1500,
+            500
+          ],
+          [
+            200,
+            null,
+            1500,
+            1500
+          ]
+        ],
+        "j_fan_assisted_direction_of_discharge_mm": 1500
+      },
+      "limitations_or_notes": [
+        "Figure 5.3 certified-closer marker applies only to listed rows, not all rows.",
+        "2002 and 2004 horizontal-opening gas-input bands differ.",
+        "No later-edition diagonal-reduction rule inferred."
+      ],
+      "certified_closer_exception_rows": [
+        "b",
+        "c",
+        "g",
+        "h"
+      ],
+      "certified_closer_exception_condition": "Only when the specific appliance is certified for closer installation; do not automatically reduce the table clearance.",
+      "source_figure_notes": [
+        "All distances measured to nearest part of terminal.",
+        "Prohibited area below electricity meter or fuse box extends to ground level.",
+        "Covered-area restrictions under 5.13.6.6.",
+        "LP cylinder clearances also require Appendix J Figures J2(a), J3(a).",
+        "For appliances not addressed in figure seek technical regulator acceptance."
+      ],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "terminal_under_covered_area",
+      "source_clause_or_figure": "5.13.6.6",
+      "pdf_pages": [
+        113
+      ],
+      "verified_rules": {
+        "minimum_open_sides": 2,
+        "free_airflow_across_terminal": true
+      },
+      "limitations_or_notes": [
+        "Applies to balanced-flue, room-sealed and outdoor appliance terminals as specified.",
+        "No verified one-open-side fan-assisted alternative in this clause; do not import later wording."
+      ],
+      "implementation_status": "SOURCE_CHECKED_BASE_CASE_WITH_CONDITIONS"
+    },
+    {
+      "gasfacts_check": "terminal_property_boundary",
+      "source_clause_or_figure": "NOT VERIFIED",
+      "pdf_pages": [],
+      "verified_rules": {},
+      "limitations_or_notes": [
+        "Do not show a numeric clearance copied from 2013/2022. Refer to relevant clause/figure, regulator, and site conditions."
+      ],
+      "implementation_status": "UNSUPPORTED_IN_SUPPLIED_EDITION_AS_STANDALONE_LOOKUP"
+    },
+    {
+      "gasfacts_check": "terminal_balcony_specific",
+      "source_clause_or_figure": "NOT VERIFIED",
+      "pdf_pages": [],
+      "verified_rules": {},
+      "limitations_or_notes": [
+        "Do not show a numeric clearance copied from 2013/2022. Refer to relevant clause/figure, regulator, and site conditions."
+      ],
+      "implementation_status": "UNSUPPORTED_IN_SUPPLIED_EDITION_AS_STANDALONE_LOOKUP"
+    }
+  ],
+  "excluded": [
+    "Other Findings free-text category",
+    "Non-selectable incinerator/kiln flue lookup rows",
+    "Other gas installation sections not used by GasFacts"
+  ],
+  "safety_notes": [
+    "These are concise factual references, not full standards or substitutes for them.",
+    "Jurisdiction adoption and any amendments must be established separately before field reliance.",
+    "Manufacturer instructions, certified reductions and technical regulator decisions are not automatically covered by base values.",
+    "Never alter 2013/2022 logic to accommodate these historical editions."
+  ],
+  "verification_scope": {
+    "source_pdf_pages": 273,
+    "basis": "Relevant appliance, flue, Figure 5.1, Figure 5.3, Table 5.3, flue table, and Appendix L text cross-checked against supplied PDF.",
+    "not_verified": "Any amendments not incorporated in supplied PDF; actual jurisdictional adoption dates; appliance-specific certified closer installation; approval of regulator exceptions.",
+    "implementation_rule": "Use explicitly supported base-case values only. Hide or mark unavailable unsupported cases. Never represent certification or regulator discretion as automatic reduced clearance."
+  }
+}
